@@ -18,7 +18,8 @@ class StremiLite:
         # Estado de la pestaña actual
         self.pestana_actual = "todas"      
         
-        # lista de película
+        # lista de película 
+        # Si lo ejecutan las peliculas viene asociadas con su URL en local por la cual no las mostrara porque no tiene esas peliculas
         self.peliculas = [
             ("Aqui me quedo", r"C:\Users\xdgam\OneDrive\Escritorio\STREMI-O\PORTADAS\Aqui me Quedo Portada.jpg", r"C:\Users\xdgam\OneDrive\Escritorio\STREMI-O\PELICULAS\Aqui me Quedo¡.mp4"),
             ("Otros 4 Litros", r"C:\Users\xdgam\OneDrive\Escritorio\STREMI-O\PORTADAS\Otros 4 litros Portada.jpg", r"C:\Users\xdgam\OneDrive\Escritorio\STREMI-O\PELICULAS\Otros 4 Litros.mp4"),
